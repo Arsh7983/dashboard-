@@ -58,3 +58,5 @@ As a **Freelance Data Analyst**, my goal was to transform raw, fragmented sales 
 3. **Customer Retention & VIP Focus:**
    * *Finding:* Active customer count peaked in **2023 (638)** before declining by ~10% in **2024 (573)**, while the top 5 accounts alone contributed over **$30,400 in net profit**.
    * *Recommendation:* Proposed a dedicated loyalty program for top-tier buyers alongside a re-engagement campaign for inactive 2023 customers.
+     See what the dashboard looks like-https://github.com/Arsh7983/dashboard-/blob/main/Retail%20Sales%20%26%20Profit%20Performance%20Dashboard.png
+     
